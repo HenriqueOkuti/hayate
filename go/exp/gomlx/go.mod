@@ -9,7 +9,7 @@ require (
 	github.com/gomlx/gomlx v0.28.34
 	github.com/gomlx/onnx-gomlx v0.5.31
 	github.com/parquet-go/parquet-go v0.32.0
-	golang.org/x/text v0.35.0
+	golang.org/x/text v0.39.0
 )
 
 require (
